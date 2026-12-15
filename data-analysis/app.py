@@ -7,7 +7,6 @@ import json
 import calendar
 
 import utils.transport
-import utils.session
 app = Flask(__name__)
 
 # Configuration

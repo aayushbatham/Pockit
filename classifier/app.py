@@ -3,7 +3,6 @@ from model.sms_classifier import SMSClassifier
 from preprocessing.text_processor import TextProcessor
 
 import utils.transport
-import utils.session
 app = Flask(__name__)
 classifier = SMSClassifier()
 processor = TextProcessor()
